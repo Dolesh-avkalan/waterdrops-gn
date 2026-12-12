@@ -22,7 +22,7 @@ Everything stays editable: every setting is in the Geometry Nodes modifier panel
 
 ## Install
 
-1. Download `waterdrops_gn-1.0.0.zip` (don't unzip it).
+1. Download **[waterdrops_gn-1.0.0.zip](https://github.com/Dolesh-avkalan/waterdrops-gn/raw/main/waterdrops_gn-1.0.0.zip)** (don't unzip it).
 2. Blender: **Edit > Preferences > Get Extensions**, the arrow menu (top right) > **Install from Disk...**, pick the zip.
    Or drag the zip into Blender's window.
 3. In the 3D Viewport press **N** and open the **WaterDrops** tab.
