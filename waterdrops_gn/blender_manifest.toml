@@ -1,0 +1,15 @@
+schema_version = "1.0.0"
+
+id = "waterdrops_gn"
+version = "1.0.0"
+name = "WaterDrops GN"
+tagline = "Procedural water drops, frost, ice spiral and cold mist"
+maintainer = "Dolesh"
+type = "add-on"
+website = "https://github.com/Dolesh-avkalan/waterdrops-gn"
+tags = ["Geometry Nodes", "Object", "Material"]
+
+blender_version_min = "5.2.0"
+
+license = ["SPDX:CC0-1.0"]
+copyright = ["2026 Dolesh"]
